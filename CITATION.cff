@@ -1,1 +1,17 @@
-Pons-Oliver, M., Vasileva, F., Barrera-Gómez, J., Leite, N. & López-Ros, V. (2026). Understanding practice variability in early sport-specific skill learning: A systematic review and meta-analysis. [Journal Name], [Volume(Issue)], pages. DOI: XXXXXXXX
+cff-version: 1.2.0
+message: "If you use this software, please cite the accompanying research article."
+type: software
+authors:
+  - family-names: Pons-Oliver
+    given-names: Martí
+  - family-names: Vasileva
+    given-names: F.
+  - family-names: Barrera-Gómez
+    given-names: J.
+  - family-names: Leite
+    given-names: N.
+  - family-names: López-Ros
+    given-names: V.
+title: "R scripts for the meta-analysis of practice variability in early sport-specific skill learning"
+version: 1.0.0
+date-released: 2026-12-01
